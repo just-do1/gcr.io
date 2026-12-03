@@ -30,13 +30,13 @@ jobs:
       - name: Docker pull and push
         run: |
           echo "abc"
-          docker pull diegosouzapw/omniroute:3.8.54-web-bun
-          docker tag diegosouzapw/omniroute:3.8.54-web-bun ghcr.io/just-do1/diegosouzapw/omniroute:3.8.54-web-bun
-          docker push ghcr.io/just-do1/diegosouzapw/omniroute:3.8.54-web-bun
+          docker pull diegosouzapw/omniroute:3.8.54
+          docker tag diegosouzapw/omniroute:3.8.54 ghcr.io/just-do1/diegosouzapw/omniroute:3.8.54
+          docker push ghcr.io/just-do1/diegosouzapw/omniroute:3.8.54
 
-          docker pull caddy:2.11.9
-          docker tag caddy:2.11.9 ghcr.io/just-do1/caddy:2.11.9
-          docker push ghcr.io/just-do1/caddy:2.11.9
+          # docker pull caddy:2.11.9
+          # docker tag caddy:2.11.9 ghcr.io/just-do1/caddy:2.11.9
+          # docker push ghcr.io/just-do1/caddy:2.11.9
 
           # docker pull docker.langfuse.com/langfuse/langfuse:4
           # docker tag docker.langfuse.com/langfuse/langfuse:4 ghcr.io/just-do1/langfuse/langfuse:4
