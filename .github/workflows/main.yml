@@ -30,9 +30,9 @@ jobs:
       - name: Docker pull and push
         run: |
           echo "abc"
-          docker pull diegosouzapw/omniroute:3.8.55-web
-          docker tag diegosouzapw/omniroute:3.8.55-web ghcr.io/just-do1/diegosouzapw/omniroute:3.8.55-web
-          docker push ghcr.io/just-do1/diegosouzapw/omniroute:3.8.55-web
+          docker pull golang:1.27.4-alpine
+          docker tag golang:1.27.4-alpine ghcr.io/just-do1/golang:1.27.4-alpine
+          docker push ghcr.io/just-do1/golang:1.27.4-alpine
 
           # docker pull caddy:2.11.9
           # docker tag caddy:2.11.9 ghcr.io/just-do1/caddy:2.11.9
