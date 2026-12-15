@@ -30,9 +30,9 @@ jobs:
       - name: Docker pull and push
         run: |
           echo "abc"
-          docker pull alpine:3.24
-          docker tag alpine:3.24 ghcr.io/just-do1/alpine:3.24
-          docker push ghcr.io/just-do1/alpine:3.24
+          # docker pull alpine:3.24
+          # docker tag alpine:3.24 ghcr.io/just-do1/alpine:3.24
+          # docker push ghcr.io/just-do1/alpine:3.24
           
           docker pull node:22.23.4-alpine
           docker tag node:22.23.4-alpine ghcr.io/just-do1/node:22.23.4-alpine
